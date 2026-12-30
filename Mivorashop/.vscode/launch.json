@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Mivorashop (MySQL)",
+      "request": "launch",
+      "mainClass": "com.mivorashop.main.MivorashopApplication",
+      "projectName": "Mivorashop",
+      "vmArgs": "-Dmivora.db.mode=mysql"
+    }
+  ]
+}

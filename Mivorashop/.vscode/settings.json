@@ -1,0 +1,10 @@
+{
+  "java.jdt.ls.java.home": "C:\\Users\\MONIKA\\.jdks\\openjdk-25.0.2",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-17",
+      "path": "C:\\Users\\MONIKA\\.jdks\\openjdk-25.0.2",
+      "default": true
+    }
+  ]
+}
